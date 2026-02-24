@@ -33,9 +33,9 @@
 ---
 
 
-## 📊 GitHub Stats
+## 📊 GitHub Contribution Graph
 
-![Arnav's GitHub stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Arnav13-stack&show_icons=true&theme=radical)
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Arnav13-stack&theme=github-dark)
 ---
 
 ## 📫 Connect With Me
