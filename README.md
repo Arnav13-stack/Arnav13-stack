@@ -32,10 +32,10 @@
 
 ---
 
+
 ## 📊 GitHub Stats
 
-![Arnav's GitHub stats](https://github-readme-stats.vercel.app/api?username=Arnav13-stack&show_icons=true&theme=radical)
-
+![Arnav's GitHub stats](https://github-readme-stats.vercel.app/api?username=Arnav13-stack&show_icons=true&theme=radical&cache_seconds=1800)
 ---
 
 ## 📫 Connect With Me
