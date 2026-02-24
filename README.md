@@ -35,7 +35,31 @@
 
 ## 📊 GitHub Contribution Graph
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Arnav13-stack&theme=github-dark)
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Arnav13-stack&theme=github-dark)---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Arnav13-stack&show_icons=true&theme=github_dark)
+
+---
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Arnav13-stack&theme=github-dark&hide_border=false)
+
+---
+
+## 🧠 Most Used Languages
+
+![Top Langs](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Arnav13-stack&layout=compact&theme=github_dark)
+
+---
+
+## 👀 Profile Views
+
+![Profile Views](https://komarev.com/ghpvc/?username=Arnav13-stack&color=blue&style=flat)
+
+---
 ---
 
 ## 📫 Connect With Me
