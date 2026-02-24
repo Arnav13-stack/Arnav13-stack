@@ -35,7 +35,7 @@
 
 ## 📊 GitHub Stats
 
-![Arnav's GitHub stats](https://github-readme-stats.vercel.app/api?username=Arnav13-stack&show_icons=true&theme=radical&cache_seconds=1800)
+![Arnav's GitHub stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Arnav13-stack&show_icons=true&theme=radical)
 ---
 
 ## 📫 Connect With Me
