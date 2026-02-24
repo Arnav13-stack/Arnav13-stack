@@ -44,11 +44,7 @@
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Arnav13-stack&theme=github-dark&hide_border=false)
 
----
 
-## 🧠 Most Used Languages
-
-![Top Langs](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Arnav13-stack&layout=compact&theme=github_dark)
 
 ---
 
