@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Arnav Abhijeet
 
-🎓 B.TECH (Computeer Science and Engineering)  
+🎓 B.TECH (Computer Science and Engineering)  
 💻 Full Stack Developer | AI Explorer | Healthcare AI Builder  
 🚀 Building AI-powered systems & intelligent dashboards  
 
