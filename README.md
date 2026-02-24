@@ -37,9 +37,6 @@
 
 ![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Arnav13-stack&theme=github-dark)---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Arnav13-stack&show_icons=true&theme=github_dark)
 
 ---
 
